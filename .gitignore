@@ -1,0 +1,24 @@
+# UE 생성 폴더
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# 에셋 외부 액터 캐시가 아닌 것들은 커밋 (아래 두 폴더는 레벨 데이터라 커밋해야 함)
+# Content/__ExternalActors__/
+# Content/__ExternalObjects__/
+
+# IDE
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.opensdf
+*.sdf
+
+# 개인 폴더
+Content/Developers/
