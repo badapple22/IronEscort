@@ -22,3 +22,6 @@ Build/
 
 # 개인 폴더
 Content/Developers/
+
+# VS 솔루션 변환 보고서
+UpgradeLog*.htm
